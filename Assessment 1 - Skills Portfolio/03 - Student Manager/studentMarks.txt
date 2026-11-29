@@ -10,3 +10,5 @@
 8327,Alan Shearer,20,20,20,100
 2983,Les Ferdinand,15,17,18,92
 1234,Alice Jane,12,23,12,45
+3456,Alice Jane,12,23,23,30
+3578,Ben Riley,12,13,24,30
